@@ -1,5 +1,11 @@
 [
     {
+        "path":  "mta/loader.dll",
+        "size":  1529344,
+        "hash":  "2806172edc1c62e11630ebfd47679f26",
+        "can_skip":  "false"
+    },
+    {
         "path":  "mta/core.dll",
         "size":  2508800,
         "hash":  "d3a6f56a68c4e05088e417f3b887c02a",
