@@ -10,5 +10,17 @@
         "size":  2508800,
         "hash":  "d3a6f56a68c4e05088e417f3b887c02a",
         "can_skip":  "false"
+    },
+    {
+        "path":  "data/peds.ide",
+        "size":  56769,
+        "hash":  "df53514c8170ef75e6fcb92b4f99b7dc",
+        "can_skip":  "false"
+    },
+    {
+        "path":  "data/vehicles.ide",
+        "size":  42637,
+        "hash":  "93d75585d61b9811a5bbc4939970c288",
+        "can_skip":  "false"
     }
 ]
